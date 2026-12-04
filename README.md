@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hi there, I'm Ahmed Mohamed 👋
-### 📊 Data Analyst | Business Intelligence & Data Modeling Specialist
-**Transforming raw and complex data into actionable business intelligence & executive dashboards.**
+# Hi there, I'm Ahmed Mohamed Zaki 👋
+### 📊 BI Developer & Data Analyst
+**Transforming complex datasets and operations into interactive, dynamic dashboards and scalable analytical models that empower strategic decision-making.**
+
+> *"I help growing businesses optimize operational performance and make faster, data-backed decisions through interactive Power BI dashboards and robust data modeling."*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mohamed-ab4702295)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.alfeeqi@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub_Projects-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmed-alfeeqe?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Projects-GitHub_Repos-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmed-alfeeqe?tab=repositories)
 
 ---
 
@@ -14,50 +16,67 @@
 
 ## 👨‍💻 About Me
 
--  Based in **Cairo, Egypt**.
--  Passionate **Data Analyst** focused on solving business challenges using data-driven insights.
--  Strong foundation in **Data Modeling (Star Schema), Advanced DAX, Power Query (ETL), and Interactive Dashboard Design**.
--  Experienced in querying relational databases with **SQL** and conducting exploratory data analysis with **Python & Excel**.
--  Committed to clear data storytelling that empowers stakeholders to make confident operational decisions.
+- 📍 Based in **Cairo, Egypt** — Available for Data & BI Projects.
+- 🎯 Detail-oriented **BI Developer & Data Analyst** proficient in **Power BI, SQL, Python, and Excel**.
+- 🏆 Qualified for the **Egyptian Collegiate Programming Contest (ECPC)**, demonstrating strong algorithmic problem-solving and logical reasoning.
+- 🎓 Computer Science student at **Obour Institutes** (Expected Graduation: **2027**) & graduate of the **Comprehensive Data Analysis Track (2025)**.
+- 🤝 Leadership & mentoring background as an **Instructor Assistant at iSchool** and **Technical Coach & Head of HR at CPC**.
 
 ---
 
-## 🛠️ Technical Skills & Toolkit
+## 💼 Offered Services
+
+- **📊 Interactive BI Dashboards:** End-to-end executive reports with intuitive KPI cards, localized currency formatting, and dynamic multi-level drill-downs (`Power BI`, `DAX`, `Executive KPIs`).
+- **🏗️ Data Modeling & Schemas:** Architecting clean Star Schemas, managing 1-to-many relationships, Row-Level Security (RLS), and optimized measures (`Star Schema`, `RLS`, `Query Optimization`).
+- **🧹 Data Cleaning & Transformation:** Data profiling, outlier handling, and ETL pipeline building (`SQL`, `Power Query`, `Python`).
+
+---
+
+## 🛠️ Technical & Analytical Skills
 
 <div align="center">
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Business Intelligence & Viz** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-orange?style=flat-square) ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
-| **Data Querying & Modeling** | ![SQL](https://img.shields.io/badge/SQL-Relational_Databases-blue?style=flat-square&logo=sqlite&logoColor=white) ![Star Schema](https://img.shields.io/badge/Data_Modeling-Star_Schema-success?style=flat-square) ![Power Query](https://img.shields.io/badge/ETL-Power_Query-yellow?style=flat-square) |
-| **Programming & Analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Version Control & Collaboration**| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+| **Data Analysis & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-FF6F00?style=flat-square&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logoColor=white) ![Star Schema](https://img.shields.io/badge/Data_Modeling-Star_Schema-009688?style=flat-square) ![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
+| **Programming & Databases** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Core & Version Control** | ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-6C63FF?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 </div>
 
 ---
 
-## 🚀 Featured Portfolio Projects
+## 🚀 Featured Projects
 
 ### 📈 [1. Internet Sales & Business Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-Analysis-Dashboard)
-- **Overview:** An end-to-end retail sales intelligence solution analyzing customer demographics, profitability drivers, and regional performance.
-- **Key Highlights:** Star Schema architecture, dynamic DAX measures, AI-powered Decomposition Trees for root-cause diagnosis, and modern custom UI/UX.
-- **Tech Used:** `Power BI Desktop`, `DAX`, `Star Schema Modeling`, `SVG Layouts`.
+- **Overview:** End-to-end retail sales and financial performance dashboard analyzing revenue, customer behavior, and regional profitability.
+- **Key Highlights:** Optimized Star Schema data model, dynamic DAX KPIs (Revenue, Profit Margin, YoY/MoM Growth), AI-powered Decomposition Trees, and interactive drill-downs.
+- **Stack:** `Power BI` `DAX` `Star Schema` `Power Query`
 
 ### 🌦️ [2. Cairo Weather & Climate Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/Cairo-Weather-Analytics-PowerBI)
-- **Overview:** A deep-dive meteorological data analysis platform tracking multi-year climate telemetry in Cairo, Egypt.
-- **Key Highlights:** Temperature range area dynamics, rainfall and humidity distribution patterns, and wind-to-pressure correlation analysis.
-- **Tech Used:** `Power BI Desktop`, `Excel Data Ingestion`, `Power Query`, `DAX`, `Custom Theming`.
+- **Overview:** Long-term historical meteorological analytics dashboard tracking multi-year climate trends, temperature dynamics, and atmospheric conditions in Cairo, Egypt.
+- **Key Highlights:** Temperature range area analysis, precipitation & humidity distributions, and wind-to-pressure correlation modeling.
+- **Stack:** `Power BI` `Excel` `Power Query` `DAX` `Time-Series Analysis`
 
 ---
 
-## 📬 Let's Connect!
+## 🧭 Work & Leadership Experience
 
-- 💼 **LinkedIn:** [Ahmed Mohamed](https://www.linkedin.com/in/ahmed-mohamed-ab4702295)
+- **Instructor Assistant (Part-Time)** — *iSchool* *(Jun 2026 – Present | Remote, Cairo)*
+  Delivering interactive coding sessions, troubleshooting technical exercises, and evaluating student projects.
+- **Technical Coach & Head of HR** — *Competitive Programming Community (CPC)* *(2024 – Present | Cairo)*
+  Mentoring students in C++, Data Structures, and Algorithms, while directing recruitment and member evaluation cycles.
+
+---
+
+## 📬 Let's Collaborate
+
+- 💼 **LinkedIn:** [Ahmed Mohamed Zaki](https://www.linkedin.com/in/ahmed-mohamed-ab4702295)
 - ✉️ **Email:** [ahmed.alfeeqi@gmail.com](mailto:ahmed.alfeeqi@gmail.com)
+- 📞 **Phone:** +20 109 717 5629
 - 🐙 **GitHub:** [@ahmed-alfeeqe](https://github.com/ahmed-alfeeqe)
 
 ---
 <div align="center">
-  <sub>⭐️ From Data to Insights, From Insights to Value ⭐️</sub>
+  <sub>⭐️ Ready to Make Data-Driven Decisions? Let's Connect! ⭐️</sub>
 </div>
