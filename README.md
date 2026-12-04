@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mohamed-ab4702295)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.alfeeqi@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Projects-GitHub_Repos-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmed-alfeeqe?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ahmedalfeqi.is--a.dev-24292e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedalfeqi.is-a.dev/)
 
 ---
 
@@ -71,6 +71,7 @@
 
 ## 📬 Let's Collaborate
 
+- 🌐 **Portfolio:** [ahmedalfeqi.is-a.dev](https://ahmedalfeqi.is-a.dev/)
 - 💼 **LinkedIn:** [Ahmed Mohamed Zaki](https://www.linkedin.com/in/ahmed-mohamed-ab4702295)
 - ✉️ **Email:** [ahmed.alfeeqi@gmail.com](mailto:ahmed.alfeeqi@gmail.com)
 - 📞 **Phone:** +20 109 717 5629
