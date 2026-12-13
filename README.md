@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Hi there, I'm Ahmed Mohamed Zaki 👋
 ### 📊 BI Developer & Data Analyst
@@ -53,17 +53,22 @@
 - **Key Highlights (Week 3 ML Lead):** Engineered 11 time-series features (`lag_12` = 66.4% GB importance, 3-month rolling stats, sin/cos cyclical month), benchmarked 4 models on a 2018 chronological holdout (**Random Forest R² = 0.670** variance explained, **MAE = $12,353**), and produced a reconciled **$876,283 (+21.4% YoY)** 2019 Gradient Boosting forecast ($0.00 gap across categories).
 - **Stack:** `Python` `Scikit-learn` `PostgreSQL` `Star Schema` `SQL` `Tableau` `RFM` `Pareto 80/20`
 
-### 📈 [2. Internet Sales & Business Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-Analysis-Dashboard)
+### 📊 [2. Enterprise Sales, Star Schema & CRM Relationships Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-StarSchema-CRM-Dashboard)
+- **Overview:** 5-page custom Dark Navy-Teal Power BI suite across **24 tables and 19 relationships** covering 4 semantic models: Global Superstore (**$2.30M** sales, 5,009 orders, **$286K** profit, 12.5% margin), US Taxed Sales ($140.3K sales, $9.4K tax), Egypt Branch Star Schema (3,702,300 across 100 orders), and CRM/Employee relationships ($68,950 M2M sales, 17 interactions).
+- **Key Highlights:** Engineered unique surrogate keys (`Product Key` for 1,894 rows, composite `Geography Key` by City/State/Postal Code), filter-responsive `Return Rate` (5.9% / 296 orders), chronological `Year-Month` trends, 1-to-1 Employee & bridged Many-to-Many CRM (`Dim_Customer_M2M`), and PII governance (removed `Address`, hid `NationalID`).
+- **Stack:** `Power BI` `DAX` `Star Schema` `1:1 & M:M Bridge` `Power Query` `Custom JSON Theme`
+
+### 📈 [3. Internet Sales & Business Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-Analysis-Dashboard)
 - **Overview:** End-to-end retail sales and financial performance dashboard analyzing revenue, customer behavior, and regional profitability.
 - **Key Highlights:** Optimized Star Schema data model, dynamic DAX KPIs (Revenue, Profit Margin, YoY/MoM Growth), AI-powered Decomposition Trees, and interactive drill-downs.
 - **Stack:** `Power BI` `DAX` `Star Schema` `Power Query`
 
-### 🌦️ [3. Cairo Weather & Climate Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/Cairo-Weather-Analytics-PowerBI)
+### 🌦️ [4. Cairo Weather & Climate Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/Cairo-Weather-Analytics-PowerBI)
 - **Overview:** Long-term historical meteorological analytics dashboard tracking multi-year climate trends, temperature dynamics, and atmospheric conditions in Cairo, Egypt.
 - **Key Highlights:** Temperature range area analysis, precipitation & humidity distributions, and wind-to-pressure correlation modeling.
 - **Stack:** `Power BI` `Excel` `Power Query` `DAX` `Time-Series Analysis`
 
-### 🚌 [4. SWVL Operational & Financial Performance Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/SWVL-Operational-Financial-Dashboard)
+### 🚌 [5. SWVL Operational & Financial Performance Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/SWVL-Operational-Financial-Dashboard)
 - **Overview:** Interactive Power BI dashboard tracking transit KPIs, fleet seat utilization, booking trends, and regional financial margins.
 - **Key Highlights:** 5-table Star Schema with Row-Level Security (RLS) and DAX YoY/Seat Utilization measures.
 - **Stack:** `Power BI` `Row-Level Security` `Star Schema` `DAX`
