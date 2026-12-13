@@ -38,8 +38,8 @@
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Data Analysis & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-FF6F00?style=flat-square&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logoColor=white) ![Star Schema](https://img.shields.io/badge/Data_Modeling-Star_Schema-009688?style=flat-square) ![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
-| **Programming & Databases** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Data Analysis & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-FF6F00?style=flat-square&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logoColor=white) ![Star Schema](https://img.shields.io/badge/Data_Modeling-Star_Schema-009688?style=flat-square) ![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
+| **Programming & Databases** | ![SQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | **Core & Version Control** | ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-6C63FF?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 </div>
@@ -48,15 +48,25 @@
 
 ## 🚀 Featured Projects
 
-### 📈 [1. Internet Sales & Business Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-Analysis-Dashboard)
+### 🤖 [1. Store Sales Dataset Analysis & 2019 ML Forecasting (DEPI Graduation Project)](https://github.com/ahmed-alfeeqe/Store-Sales-Dataset-Analysis)
+- **Overview:** End-to-end retail analytics pipeline over **$2.26M** in gross sales (9,799 clean rows, 4,922 orders, 793 customers, 48 states + DC) spanning Python cleaning, a 6-table PostgreSQL Star Schema, SQL/Python EDA, ML forecasting, and a 3-page Tableau Executive Dashboard.
+- **Key Highlights (Week 3 ML Lead):** Engineered 11 time-series features (`lag_12` = 66.4% GB importance, 3-month rolling stats, sin/cos cyclical month), benchmarked 4 models on a 2018 chronological holdout (**Random Forest R² = 0.670** variance explained, **MAE = $12,353**), and produced a reconciled **$876,283 (+21.4% YoY)** 2019 Gradient Boosting forecast ($0.00 gap across categories).
+- **Stack:** `Python` `Scikit-learn` `PostgreSQL` `Star Schema` `SQL` `Tableau` `RFM` `Pareto 80/20`
+
+### 📈 [2. Internet Sales & Business Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/PowerBI-Sales-Analysis-Dashboard)
 - **Overview:** End-to-end retail sales and financial performance dashboard analyzing revenue, customer behavior, and regional profitability.
 - **Key Highlights:** Optimized Star Schema data model, dynamic DAX KPIs (Revenue, Profit Margin, YoY/MoM Growth), AI-powered Decomposition Trees, and interactive drill-downs.
 - **Stack:** `Power BI` `DAX` `Star Schema` `Power Query`
 
-### 🌦️ [2. Cairo Weather & Climate Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/Cairo-Weather-Analytics-PowerBI)
+### 🌦️ [3. Cairo Weather & Climate Analytics Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/Cairo-Weather-Analytics-PowerBI)
 - **Overview:** Long-term historical meteorological analytics dashboard tracking multi-year climate trends, temperature dynamics, and atmospheric conditions in Cairo, Egypt.
 - **Key Highlights:** Temperature range area analysis, precipitation & humidity distributions, and wind-to-pressure correlation modeling.
 - **Stack:** `Power BI` `Excel` `Power Query` `DAX` `Time-Series Analysis`
+
+### 🚌 [4. SWVL Operational & Financial Performance Dashboard (Power BI)](https://github.com/ahmed-alfeeqe/SWVL-Operational-Financial-Dashboard)
+- **Overview:** Interactive Power BI dashboard tracking transit KPIs, fleet seat utilization, booking trends, and regional financial margins.
+- **Key Highlights:** 5-table Star Schema with Row-Level Security (RLS) and DAX YoY/Seat Utilization measures.
+- **Stack:** `Power BI` `Row-Level Security` `Star Schema` `DAX`
 
 ---
 
